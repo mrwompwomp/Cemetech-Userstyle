@@ -57,8 +57,6 @@ li.navbutton:hover {
 /* hide useless stuff */
 .sidebar__section:nth-child(1),
 .sidebar__section:nth-child(3),
-.topictail form,
-.topictail div:last-child,
 #cemetech-at-a-glance .glance_boxes > div:nth-child(3),
 .sax-username[title^="saxjax@cemetech.net"],
 #mcmap > .chat,
@@ -86,6 +84,7 @@ img.avatar,
 .profile_avatar img,
 .ppd_graph img,
 .forum-action-button,
+.userinfo--linkbutton,
 .post-action-button,
 div.staffpix img,
 div.staffpixsmall img {
@@ -137,7 +136,7 @@ tr > th {
 	padding: 0 0.1875rem !important;
 }
 
-.mainbodyinner > *:not(ul):not(ol) {
+.mainbodyinner > *:not(ul):not(ol):not(hr):not(#forum-post-stats) {
 	padding: 0.1875rem !important;
 }
 
@@ -232,6 +231,7 @@ table.forumline table table table > * {
 
 /* pips */
 .pips,
+.userinfo--pips,
 .profile_brief .gen:nth-child(6) {
 	display: inline-block;
 	width: fit-content;
@@ -239,6 +239,10 @@ table.forumline table table table > * {
 	height: 0.75em !important;
 	border-radius: 3px;
 	background: #7B291B;
+}
+
+.userinfo--pips {
+    background-image: none!important;
 }
 
 .pips img[src*="pips"]:not([src*="expert"]),
@@ -408,6 +412,15 @@ div.code button:active {
 }
 
 /* fix about page nonsense */
+
 .mainbodyinner > div[style="clear: both; border-bottom: 2px solid #bbb;"] {
 	overflow: auto;
+}
+
+.userinfo--posts-per-day, .userinfo--avatar, .userinfo--data-fields {
+    border: none!important;
+}
+
+.userinfo--posts-per-day {
+    overflow: auto!important;
 }
