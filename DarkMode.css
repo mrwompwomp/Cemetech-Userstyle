@@ -1,5 +1,5 @@
 body,
-.sax__message-text>span>a {
+.sax__message-text > span > a {
     background-color: #070820;
 }
 
@@ -20,7 +20,7 @@ body,
 .gsc-refinementHeader.gsc-refinementhInactive,
 .treeview ul,
 .post {
-    background: #2C394B !important;
+    background: #2C364B !important;
     color: aliceblue;
 }
 
@@ -30,7 +30,7 @@ body,
 .gsc-refinementHeader.gsc-refinementhActive {
     background: #3C495B !important;
     color: azure;
-    border-color: #2C394B;
+    border-color: #2C364B;
 }
 
 .largetext,
@@ -77,14 +77,14 @@ table.forumline table table td:first-of-type,
 #___gcse_0,
 .mainbody,
 div#hbot {
-    background: #0C3C5B !important;
+    background: #1e253b !important;
     box-shadow: none;
 }
 
 .row2 .post,
 table.archives-listing,
 .archives-listing > thead > tr {
-    border-color: #0C3C5B !important;
+    border-color: #1e253b !important;
 }
 
 .sidebar__section,
@@ -138,12 +138,14 @@ tr > th {
 
 .sax-message a,
 .pips,
+.userinfo--pips,
 .profile_brief .gen:nth-child(6) {
     background: #23c694;
     color: #050623;
 }
 
 .forum-action-button,
+.userinfo--linkbutton,
 .nav-section__item > h3,
 .post-action-button,
 .nav-section__item > h2,
@@ -153,7 +155,7 @@ tr > th {
 
 /* polls */
 table.forumline table table table {
-	background: #23c694;
+    background: #23c694;
 }
 
 /* new profile graphs */
@@ -184,6 +186,6 @@ table.forumline table table table {
 }
 
 .news-year, .news-month-overview {
-    background-color: #0C3C5B;
+    background-color: #1e253b;
     border: solid #070820 1px;
 }
